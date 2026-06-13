@@ -1,0 +1,37 @@
+# BeautyTouch Backend
+
+Stack:
+Laravel 12
+PHP 8.3
+MySQL 8
+Filament v4
+Sanctum
+Spatie Permission
+
+Architecture:
+
+Controller
+ -> Service
+ -> Repository
+ -> Model
+
+Rules:
+
+- Never put business logic in controllers.
+- Always use FormRequest validation.
+- Always use API Resources.
+- Use Service Layer.
+- Use Repository Pattern.
+- Use eager loading.
+- Use database transactions.
+- Follow SOLID.
+- Follow PSR-12.
+- Generate production-ready code.
+- Generate migration first.
+- Generate tests for critical features.
+- Use enums for statuses.
+- Never return raw models from APIs.
+- Use DTO when needed.
+- Keep controllers thin.
+- Prefer Laravel native solutions.
+- Filament Resources must be created for all admin modules.
